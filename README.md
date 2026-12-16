@@ -239,7 +239,7 @@ Analyzes A/B test data from 90,189 Cookie Cats mobile game players to evaluate w
 Shapiro-Wilk rejected normality and the Mann-Whitney U test showed no statistically significant difference in game rounds between `gate_30` and `gate_40` (**p = 0.0509**, medians **17.0** vs. **16.0**), while 1-day (**44.82%** vs. **44.23%**) and 7-day (**19.02%** vs. **18.20%**) retention were also closely aligned and 3,994 users never played a round after install; keep the current gate setup unless further data proves otherwise, and focus on post-install onboarding, UX clarity, and early-stage engagement.
 
 
-👉 <a href="2.A:B_testing_mobile_game/ab_tesing_mobile_game_ENG.ipynb">Click here to view Project 7</a>
+👉 <a href="product_experimentation_user_retention_analysis/Product_Experimentation_User_Retention_Analysis.ipynb">Click here to view Project 7</a>
 
 
 

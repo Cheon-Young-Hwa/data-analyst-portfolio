@@ -288,6 +288,6 @@ Analyzes the comeback performance of RIIZE and NCT WISH, two K-pop boy groups un
 
 These findings highlight the importance of evaluating album sales, content consumption, music consumption, and audience growth independently rather than relying on a single success metric. **Artist-specific promotion strategies** should focus on sustained music consumption and listener expansion, supported by measurable KPIs and further hypothesis validation using internal audience and campaign data.
 
-👉 <a href="Comeback_Performance_Analysis_천영화.pdf">Click here to view Project 8</a>
+👉 <a href="[Comeback_Performance_Analysis_천영화.pdf](https://github.com/Cheon-Young-Hwa/data-analyst-portfolio/blob/main/Comeback_Performance_Analysis_천영화.pdf)">Click here to view Project 8</a>
 
 

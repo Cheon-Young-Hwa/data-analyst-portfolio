@@ -246,6 +246,48 @@ Shapiro-Wilk rejected normality and the Mann-Whitney U test showed no statistica
 
 ---
 
+## K-pop Comeback Performance & Promotion Strategy Analysis
 
+**Domain:** Entertainment Analytics | Marketing Analytics | Business Strategy
+
+### Project Description
+
+Analyzes the comeback performance of RIIZE and NCT WISH, two K-pop boy groups under SM Entertainment, using publicly available data. Establishes a multidimensional KPI framework, evaluates comeback performance, explores potential drivers of performance differences, and develops actionable promotion and fandom growth strategies.
+
+### Business Questions
+
+- How can comeback performance be systematically measured across different dimensions of fan engagement and consumption?
+- How do comeback performance patterns differ between RIIZE and NCT WISH?
+- What factors may explain differences in content consumption, music consumption, and audience growth?
+- How can promotion strategies be improved to drive sustained engagement and expand the listener base?
+
+### Analytical Approach
+
+1. **KPI Framework Design:** Established a performance measurement framework covering public interest, content consumption, music consumption, audience growth, and album sales.
+2. **Comeback Performance Analysis:** Compared historical comeback performance across artists, albums, and post-release periods to identify growth patterns and performance gaps.
+3. **Hypothesis Development:** Investigated fandom characteristics, consumption patterns, and promotion strategies to explore potential drivers of performance differences.
+4. **Business Insights & Action Items:** Developed artist-specific strategic recommendations, actionable promotion initiatives, and KPIs to evaluate their effectiveness.
+
+### Key Metrics
+
+- Public Interest (Google Trends)
+- Monthly Music Video Views
+- Circle Digital Index (Weeks 1, 4, 8, and 12)
+- Spotify Korea Streams (First 7 Days)
+- Spotify Global Monthly Listeners
+- Hanteo First-Week Album Sales
+
+### Tools & Methods
+
+- **Data Sources:** Google Trends, YouTube, Circle Chart, Spotify, Hanteo Chart
+- **Methods:** KPI Framework Design, Comparative Analysis, Trend Analysis, Hypothesis Development, Promotion Strategy Analysis
+
+### Key Findings & Implications
+
+**RIIZE** demonstrated growth in its global listener base, while recent comebacks showed weaker initial content and music consumption and reduced audience expansion. **NCT WISH** achieved growth in mini-album sales and recent music video consumption, but music consumption sustainability and listener growth varied across comebacks.
+
+These findings highlight the importance of evaluating album sales, content consumption, music consumption, and audience growth independently rather than relying on a single success metric. **Artist-specific promotion strategies** should focus on sustained music consumption and listener expansion, supported by measurable KPIs and further hypothesis validation using internal audience and campaign data.
+
+👉 <a href="product_experimentation_user_retention_analysis/Product_Experimentation_User_Retention_Analysis.ipynb">Click here to view Project 8</a>
 
 
